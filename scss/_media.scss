@@ -1,0 +1,275 @@
+@media screen and (max-width: 1440px) {
+    .container {
+        max-width: 1100px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .container {
+        width: 1040px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .container {
+        width: 960px;
+    }
+    .calc__title {
+        text-align: center;
+    }
+    .calc__frase {
+        text-align: center;
+    }
+    .calc__text {
+        margin-bottom: 40px;
+    }
+    .calc__subtext {
+        margin: 26px 0px 0px 0px;
+        text-align: center;
+    }
+    .calc__section {
+        flex-direction: column;
+    }
+    .calc__container {
+        width: 97%;
+    }
+    .about__wrapper {
+        justify-content: space-between;
+        
+    }
+    .header__img {
+        transform: translateX(436px);
+    }
+
+}
+
+@media screen and (max-width: 991px) {
+    .container {
+        width: 720px;
+    }
+    .header__items {
+        display: none;
+    }
+    .header__title {
+        font-size: 56px;
+    }
+    .header__name {
+        font-size: 20px;
+    }
+    .header__price {
+        font-size: 24px;
+    }
+    .header__img {
+        transform: translate(400px, 0px);
+    }
+    .header__pricing {
+        margin-bottom: 26px;
+    }
+
+    .price__rate {
+        font-size: 18px;
+    }
+    .price__shib {
+        font-size: 18px;
+    }
+
+    .about__img {
+        width: 30%;
+    }
+    h2 {
+        font-size: 38px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .container {
+        width: 540px;
+    }
+    .header__center {
+        flex-direction: column-reverse;
+    }
+    .header__pricing {
+        justify-content: center;
+    }
+    .header__btn {
+        padding: 14px 20px; 
+        justify-content: center;
+    }
+    .header__head {
+        margin-bottom: 100px; 
+    }
+    .header__text {
+        position: static;
+        text-align: center;
+    }
+    .header__img {
+        transform: translate(0px, 0px);
+        width: 75%;
+    }
+    .price {
+        flex-direction: column;
+    }
+    .price__text {
+        text-align: center;
+        width: 75%;
+    }
+    .price__subtext {
+        margin-bottom: 32px;
+    }
+    .price__wrapper {
+        width: 80%;
+    }
+    .pricing__items{
+        flex-direction: column;
+    }
+    .pricing__item-line{
+        width: 50%;
+        transform: rotate(0deg);
+        margin: 50px 0px;
+    }
+    .calc__name{
+        font-size: 16px;
+    }
+    .calc__input {
+        width: 50%;
+    }
+    .about__title {
+        text-align: center;
+    }
+    .about__wrapper {
+        flex-direction: column;
+    }
+    .about__img {
+        width: 60%;
+        margin-bottom: 50px;
+    }
+    .about__body {
+        text-align: center;
+        margin-bottom: 38px;
+    }
+    .about__piece {
+        margin-bottom: 38px;
+    }
+    .join {
+        padding: 70px 0;
+    }
+    .about__number {
+        margin-bottom: 12px;
+    }
+    .about__item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .faq {
+        display: none;
+    }
+    .calc__wrapper {
+        flex-direction: column;
+        width: 29%;
+        margin: 0px auto;
+    }
+    .calc__container {
+        width: 85%;
+    }
+    .calc__todo {
+        display: none;
+    }
+    .calc__procent {
+        margin-top: 12px;
+        margin-bottom: 26px;
+    }
+    .calc__input {
+        margin-bottom: 26px;
+    }
+    .calc__result {
+        margin-top: 12px;
+    }
+    .calc__img {
+        margin-top: 12px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .container {
+        width: 100%;
+    }
+    .header__btn-head {
+        display: none;
+    }
+    .header__title {
+        font-size: 42px;
+    }
+    h2 {
+        font-size: 30px;
+    }
+    .price__img {
+        width: 22px;
+        height: 24px;
+    }
+    .pricing__left {
+        width: 75%;
+    }
+    .calc__frase {
+        font-size: 18px;
+    }
+    .about__text {
+        width: 80%;
+        margin: 0 auto;
+    }
+    .about__body {
+        width: 100%;
+        margin: 0 auto;
+        margin-bottom: 26px;
+        text-align: center;
+    }
+    .about__piece {
+        width: 100%;
+        margin: 0 auto;
+        margin-bottom: 26px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 405px) {
+    .calc__wrapper {
+        width: 45%;
+    }
+    .pricing__title {
+        line-height: 125%;
+    }
+    .pricing__star {
+        margin-left: 0px;
+        transform: translateX(-50px);
+    }
+    .footer__title {
+        display: none;
+    }
+    .calc {
+        margin-bottom: 150px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .calc__wrapper {
+        width: 80%;
+    }
+    .price__img {
+        width: 12px;
+        height: 14px;
+    }
+    .price__rate {
+        font-size: 14px;
+    }
+    .price__shib {
+        font-size: 14px;
+    }
+    .pricing__star {
+        margin-left: 0px;
+        transform: translateX(-40px);
+    }
+    .pricing__link {
+        font-size: 14px;
+        width: 300px;
+    }
+}
