@@ -1,10 +1,11 @@
-setInterval(function func(){
-    var num = Number(document.getElementById("num").value);
-    var result = num * 5;
-    if (num < 0){
-        result = 0;
-    }
-    else {
-        document.getElementById("result").innerHTML = parseFloat(result.toFixed(16));
-    }
-    }, 500)
+// Demo calculator: multiplies the entered amount by 5 and shows the result.
+const MULTIPLIER = 5;
+const input = document.getElementById("num");
+const result = document.getElementById("result");
+
+function updateResult() {
+  const value = Number(input.value);
+  result.textContent = value > 0 ? parseFloat((value * MULTIPLIER).toFixed(8)) : 0;
+}
+
+input.addEventListener("input", updateResult);

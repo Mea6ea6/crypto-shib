@@ -1,20 +1,12 @@
-function myFunction1() {
-  var copyText = document.getElementById("copie1");
-  copyText.select();
-  document.execCommand("copy");
-  alert("Link copied: " + copyText.value);
-}
-
-function myFunction2() {
-  var copyText = document.getElementById("copie2");
-  copyText.select();
-  document.execCommand("copy");
-  alert("Link copied: " + copyText.value);
-}
-
-function myFunction3() {
-  var copyText = document.getElementById("copie3");
-  copyText.select();
-  document.execCommand("copy");
-  alert("Link copied: " + copyText.value);
-}
+// Click on a demo address to copy it to the clipboard.
+document.querySelectorAll(".pricing__link").forEach((field) => {
+  field.addEventListener("click", () => {
+    field.select();
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(field.value);
+    } else {
+      document.execCommand("copy");
+    }
+    alert("Demo address copied: " + field.value);
+  });
+});

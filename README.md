@@ -2,7 +2,7 @@
   <img src="img/favicon.svg" width="88" alt="Retro Shiba Inu icon">
 
 # Retro Shiba Inu
-**Presale landing page layout for a "Retro Shiba" coin.**
+**Landing page layout for a Shiba-themed coin.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-open-111827?style=for-the-badge)](https://mea6ea6.github.io/crypto-shib/)
 
@@ -13,7 +13,7 @@
 
 ## About
 
-A static layout mockup of a Shiba-themed coin presale page ("Retro Shiba Inu"), made as practice in the Yandex Practicum web development course. A sibling of crypto-doge with the same section structure; prices and percentages are placeholders.
+A static layout mockup of a Shiba-themed coin landing page ("Retro Shiba Inu"), made as practice in the Yandex Practicum web development course. A sibling of crypto-doge with the same section structure; prices, QR codes and addresses are placeholders and the page does not process any transactions.
 
 Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 
@@ -26,11 +26,11 @@ Educational layout mockup; not affiliated with the brand; names/logos belong to 
 
 ## Features
 
-- Hero with the coin price line and "Buy Retro Shiba" button, neon-triangle artwork
-- Sections: Pricing, QR ("Presale in minutes"), Calculator, About us, FAQ (five questions), "Join us"
-- Profit calculator: `js/main.js` multiplies the entered amount by 5 (500% profit) and refreshes every 500 ms
-- Wallet-address fields that copy to the clipboard on click and show an alert (`js/copy.js`)
-- Responsive layout: media queries at 1440, 1200, 1199, 991, 767, 575, 405 and 350 px (kept in `scss/_media.scss`)
+- Hero with a sample price line and a Learn more button, neon-triangle artwork
+- Sections: sample price list, Supported networks (demo QR cards), Calculator, About, FAQ (five questions), closing banner
+- Multiplier demo: `js/main.js` multiplies the entered amount by 5 on every input event
+- Demo address fields that copy to the clipboard on click and show an alert (`js/copy.js`)
+- Responsive layout: media queries from 1440 down to 350 px plus fluid fixes at 1199, 767 and 480 px (kept in both `scss/_media.scss` and `css/style.css`); no horizontal scroll at 390 and 320 px
 - Local Gilroy font files in `fonts/`
 
 ## Tech stack
